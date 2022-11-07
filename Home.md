@@ -7,5 +7,12 @@
 
 ## 📚 그라운드 룰 
 
-- [우리들이 일하는 방법](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- [우리들이 일하는 방법](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-%F0%9F%91%8A%F0%9F%8F%BB)
 - [Commit Convention](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/Commit-Convention%F0%9F%93%95)
+- 브랜치 전략
+- Coding Convention
+
+## 📑 자료
+- Issue Template
+- PR Template
+- Scrum Template
