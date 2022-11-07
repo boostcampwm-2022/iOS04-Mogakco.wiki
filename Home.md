@@ -5,7 +5,7 @@
 |**S005_김범수**|**S026_신소민**|**S030_오국원**|**S043_이주훈**|
 |[@beomsoo0](https://github.com/beomsoo0)|[@sominn9](https://github.com/sominn9)|[@oguuk](https://github.com/oguuk)|[@juhoon-lee](https://github.com/juhoon-lee)|
 
-### 회의 ****
+### *** 회의 ****
 
 - 스프린트 미팅 (월: 10시 ~ 11시 30분)
     - 스프린트 기간 동안 진행할 업무 목록을 선정 후 공유한다.
