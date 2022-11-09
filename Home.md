@@ -13,7 +13,7 @@
 - Coding Convention
 
 ## 📑 자료
-- Issue Template
+- [Issue Template](https://complete-health-026.notion.site/37da46f0a4ea4c3f828528b920b4c8ea)
 - PR Template
 - Scrum Template
 
