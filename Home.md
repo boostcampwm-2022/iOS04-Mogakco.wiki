@@ -9,13 +9,13 @@
 
 - [우리들이 일하는 방법](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [Commit Convention](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%93%95-Commit-Convention)
-- 브랜치 전략
-- Coding Convention
+- [브랜치 전략](https://complete-health-026.notion.site/branch-merge-f0ed07652fc048658e68f17b4b1e3a26)
+- [Coding Convention](https://complete-health-026.notion.site/39313dc903374f699a5827c8f51238b1)
 
 ## 📑 자료
 - [Issue Template](https://complete-health-026.notion.site/37da46f0a4ea4c3f828528b920b4c8ea)
-- PR Template
-- Scrum Template
+- [PR Template](https://complete-health-026.notion.site/PR-Templates-285ec0a598c14176bfca22a6b2254b07)
+- [Scrum Template](https://complete-health-026.notion.site/ffbefe3a416d43029f906e7ebd33d355)
 
 ## 👩‍👩‍👧‍👦 미팅 기록
 | | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 |
