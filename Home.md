@@ -12,6 +12,11 @@
 - [브랜치 전략](https://complete-health-026.notion.site/branch-merge-f0ed07652fc048658e68f17b4b1e3a26)
 - [Coding Convention](https://complete-health-026.notion.site/39313dc903374f699a5827c8f51238b1)
 
+## 🌟 기획 및 디자인
+
+- [제품 백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)
+- [디자인](https://www.figma.com/file/lCKJTU7CJyAtbnLg9OQz1w/%EB%AA%A8%EA%B0%81%EC%BD%94-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)
+
 ## 📑 자료
 - [Issue Template](https://complete-health-026.notion.site/37da46f0a4ea4c3f828528b920b4c8ea)
 - [PR Template](https://complete-health-026.notion.site/PR-Templates-285ec0a598c14176bfca22a6b2254b07)
