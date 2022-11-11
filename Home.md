@@ -23,7 +23,7 @@
 - [Scrum Template](https://complete-health-026.notion.site/ffbefe3a416d43029f906e7ebd33d355)
 
 ## 👩‍👩‍👧‍👦 미팅 기록
-| | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 | 주 회고 |
+| | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 | 회고 |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
 | 1주차 | | [🗒️](https://complete-health-026.notion.site/11-08-Daily-Scrum-e5dcd683e09547b2936d0e84597126e9) | [🗒️](https://complete-health-026.notion.site/11-09-Daily-Scrum-7a6d0a4a0ad74435afc2774a408b2a9c) | [🗒️](https://complete-health-026.notion.site/11-10-Daily-Scrum-00e268bc247c433bb651eb92cf257ae2) |[🗒️](https://complete-health-026.notion.site/11-11-Daily-Scrum-96cd8161c4bd492da4ff5fb08aa31bd4)|[🗒️](https://complete-health-026.notion.site/11-11-501c9f668cbc4a97a21e9c4779b9204e)|
 | 2주차 | | | | | | |
