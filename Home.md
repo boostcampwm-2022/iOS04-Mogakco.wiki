@@ -26,7 +26,7 @@
 | | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 | 회고 |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
 | 1주차 |[🗒️](https://complete-health-026.notion.site/1-4a9480d81c3845e18d6e156279baa9f9) | [🗒️](https://complete-health-026.notion.site/11-08-Daily-Scrum-e5dcd683e09547b2936d0e84597126e9) | [🗒️](https://complete-health-026.notion.site/11-09-Daily-Scrum-7a6d0a4a0ad74435afc2774a408b2a9c) | [🗒️](https://complete-health-026.notion.site/11-10-Daily-Scrum-00e268bc247c433bb651eb92cf257ae2) |[🗒️](https://complete-health-026.notion.site/11-11-Daily-Scrum-96cd8161c4bd492da4ff5fb08aa31bd4)|[🗒️](https://complete-health-026.notion.site/11-11-501c9f668cbc4a97a21e9c4779b9204e)|
-| 2주차 | [🗒️](https://complete-health-026.notion.site/11-14-Sprint-8861ad8d23894552b563811f70d54dfe) | | | | | |
+| 2주차 | [🗒️](https://complete-health-026.notion.site/11-14-Sprint-8861ad8d23894552b563811f70d54dfe) | [🗒️](https://complete-health-026.notion.site/11-15-Daily-Scrum-254b94af318e4cdc8cbb3770982fe61e) | | | | |
 | 3주차 | | | | | | |
 | 4주차 | | | | | | |
 | 5주차 | | | | | | |
