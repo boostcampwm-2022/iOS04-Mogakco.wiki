@@ -22,3 +22,4 @@
 ## ✍🏻 기획, 기술, 그리고 설계
 
 ## 🗣 발표
+[기획 발표](https://docs.google.com/presentation/d/1LrH7-uDPvk7mrnqP2KfXXwr5yw4cxkZt6HaNpLbsSL8/edit?usp=sharing)
