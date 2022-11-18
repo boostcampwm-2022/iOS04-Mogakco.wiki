@@ -4,14 +4,28 @@
 ## 👨‍👩‍👧‍👦 미팅 기록
 <details>
 <summary>스크럼</summary>
+<div markdown="1">
+</div>
 </details>
 
 <details>
 <summary>스프린트 계획 회의록</summary>
+<div markdown="1">
+
+- [Week01 스프린트](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- [Week02 스프린트](https://www.notion.so/6e407bb00eec46919d3645f3c4198efd?v=e5683ebf416b45f5bb6ee70164c777a4&p=8861ad8d23894552b563811f70d54dfe&pm=s)
+
+</div>
 </details>
 
 <details>
 <summary>회고록</summary>
+<div markdown="1">
+
+- [Week01 회고록](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+- [Week02 회고록](https://www.notion.so/6e407bb00eec46919d3645f3c4198efd?v=e5683ebf416b45f5bb6ee70164c777a4&p=a913ca339bcb4a629aecc5b56f56cc74&pm=s)
+
+</div>
 </details>
 
 
