@@ -3,8 +3,7 @@
 
 ## 👨‍👩‍👧‍👦 미팅 기록
 
-<details>
-<summary>스프린트 계획 회의록</summary>
+**스프린트 계획 회의록**
 <div markdown="1">
 
 - [Week01 스프린트](https://complete-health-026.notion.site/11-07-Sprint-Scrum-4a9480d81c3845e18d6e156279baa9f9)
@@ -15,10 +14,8 @@
 - [Week06 스프린트]()
 
 </div>
-</details>
 
-<details>
-<summary>회고록</summary>
+**회고록**
 <div markdown="1">
 
 - [Week01 회고록](https://complete-health-026.notion.site/11-11-501c9f668cbc4a97a21e9c4779b9204e)
@@ -29,29 +26,21 @@
 - [Week06 회고록]()
 
 </div>
-</details>
-
 
 ## 💡 그라운드룰
 
-[우리들이 일하는 방법](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)  
-
-[Commit Convention](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%93%95-Commit-Convention)
+- [우리들이 일하는 방법](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)  
+- [Commit Convention](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%93%95-Commit-Convention)
 
 ## ✍🏻 기획, 기술, 그리고 설계  
 
-[다이어그램](https://drive.google.com/file/d/10GgDzZtmnbs_KT3bQLODiCxBBxKfl4LH/view?usp=share_link)
+- [다이어그램](https://drive.google.com/file/d/10GgDzZtmnbs_KT3bQLODiCxBBxKfl4LH/view?usp=share_link)
 
 ## 🗣 발표
 
-[기획 발표](https://docs.google.com/presentation/d/1LrH7-uDPvk7mrnqP2KfXXwr5yw4cxkZt6HaNpLbsSL8/edit?usp=sharing)    
-
-[2주차 데모](https://docs.google.com/presentation/d/11vrCtEAmVE5KvalWWaEnx8s6xG30QReDmYDTwYW-bFY/edit?usp=sharing)  
-
-[3주차 데모]()  
-
-[4주차 데모]()  
-
-[5주차 데모]()  
-
-[최종]()
+- [기획 발표](https://docs.google.com/presentation/d/1LrH7-uDPvk7mrnqP2KfXXwr5yw4cxkZt6HaNpLbsSL8/edit?usp=sharing)    
+- [2주차 데모](https://docs.google.com/presentation/d/11vrCtEAmVE5KvalWWaEnx8s6xG30QReDmYDTwYW-bFY/edit?usp=sharing)  
+- [3주차 데모]()  
+- [4주차 데모]()  
+- [5주차 데모]()  
+- [최종]()
