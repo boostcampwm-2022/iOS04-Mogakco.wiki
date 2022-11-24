@@ -1,5 +1,8 @@
 ## [Home](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki)
+
 ## 🧾 백로그
+
+- [백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)
 
 ## 👨‍👩‍👧‍👦 미팅 기록
 
