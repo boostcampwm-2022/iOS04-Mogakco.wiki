@@ -12,8 +12,8 @@
 <summary>스프린트 계획 회의록</summary>
 <div markdown="1">
 
-- [Week01 스프린트](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
-- [Week02 스프린트](https://www.notion.so/6e407bb00eec46919d3645f3c4198efd?v=e5683ebf416b45f5bb6ee70164c777a4&p=8861ad8d23894552b563811f70d54dfe&pm=s)
+- [Week02 스프린트](https://complete-health-026.notion.site/11-14-Sprint-Scrum-8861ad8d23894552b563811f70d54dfe)
+- [Week03 스프린트](https://complete-health-026.notion.site/11-21-Sprint-Scrum-a5956e7afef24140971fc8894c3268bd)
 
 </div>
 </details>
@@ -22,8 +22,8 @@
 <summary>회고록</summary>
 <div markdown="1">
 
-- [Week01 회고록](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
-- [Week02 회고록](https://www.notion.so/6e407bb00eec46919d3645f3c4198efd?v=e5683ebf416b45f5bb6ee70164c777a4&p=a913ca339bcb4a629aecc5b56f56cc74&pm=s)
+- [Week01 회고록](https://complete-health-026.notion.site/11-11-501c9f668cbc4a97a21e9c4779b9204e)
+- [Week02 회고록](https://complete-health-026.notion.site/11-18-a913ca339bcb4a629aecc5b56f56cc74)
 
 </div>
 </details>
