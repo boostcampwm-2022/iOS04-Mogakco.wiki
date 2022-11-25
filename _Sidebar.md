@@ -45,7 +45,7 @@
 
 - [기획 발표](https://docs.google.com/presentation/d/1LrH7-uDPvk7mrnqP2KfXXwr5yw4cxkZt6HaNpLbsSL8/edit?usp=sharing)    
 - [2주차 데모](https://docs.google.com/presentation/d/11vrCtEAmVE5KvalWWaEnx8s6xG30QReDmYDTwYW-bFY/edit?usp=sharing)  
-- [3주차 데모]()  
+- [3주차 데모](https://docs.google.com/presentation/d/1texJW-04Jr-KTFAqzkOs1MjAlacri3BuVQWX6kvgpB8/edit?usp=sharing)  
 - [4주차 데모]()  
 - [5주차 데모]()  
 - [최종]()
