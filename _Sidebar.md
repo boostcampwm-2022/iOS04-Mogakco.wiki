@@ -25,7 +25,7 @@
 
 - [Week01 회고록](https://complete-health-026.notion.site/11-11-501c9f668cbc4a97a21e9c4779b9204e)
 - [Week02 회고록](https://complete-health-026.notion.site/11-18-a913ca339bcb4a629aecc5b56f56cc74)
-- [Week03 회고록]()
+- [Week03 회고록](https://complete-health-026.notion.site/11-25-caf633927dfe47998b3c98f1541cf3a3)
 - [Week04 회고록]()
 - [Week05 회고록]()
 - [Week06 회고록]()
