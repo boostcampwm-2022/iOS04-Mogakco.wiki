@@ -12,7 +12,7 @@
 - [Week01 스프린트](https://complete-health-026.notion.site/11-07-Sprint-Scrum-4a9480d81c3845e18d6e156279baa9f9)
 - [Week02 스프린트](https://complete-health-026.notion.site/11-14-Sprint-Scrum-8861ad8d23894552b563811f70d54dfe)
 - [Week03 스프린트](https://complete-health-026.notion.site/11-21-Sprint-Scrum-a5956e7afef24140971fc8894c3268bd)
-- [Week04 스프린트]()
+- [Week04 스프린트](https://complete-health-026.notion.site/11-28-Sprint-Scrum-713a6ab54f1e4ecf8c91fb8a1e32255a)
 - [Week05 스프린트]()
 - [Week06 스프린트]()
 
