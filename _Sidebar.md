@@ -1,32 +1,41 @@
-## [Home](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki)
+## Home
 
-## 🧾 백로그
+- [크루를 소개합니다](https://complete-health-026.notion.site/502f2420e98b4d8499ce60ea6f18772b)👨‍👨‍👧‍👦
+- [우리들이 일하는 방법](https://complete-health-026.notion.site/5b9e4ebb0a754fe3825574ca2ac0f9a5)🤝🏻
+- [Code 스타일 & 컨벤션](https://complete-health-026.notion.site/1c3e42e1191b46b395dfc852a6efaf83) ⌨️
+- [Commit 컨벤션](https://complete-health-026.notion.site/Commit-Convention-39edbb65c8084706bea16ffac002108e) ⛓
+- [Branch, Merge 전략](https://complete-health-026.notion.site/branch-merge-c26f05d084534a8eb38c7f88e08e88b0) 🪵
+- [백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)🤖
 
-- [백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)
+<br>
 
-## 👨‍👩‍👧‍👦 미팅 기록
+## 👨🏻‍💻 스프린트
 
-<details>
-   <summary>스프린트 계획 회의록</summary>
+- [Week01 스프린트](https://complete-health-026.notion.site/11-07-Sprint-Scrum-4a9480d81c3845e18d6e156279baa9f9)
+- [Week02 스프린트](https://complete-health-026.notion.site/11-14-Sprint-Scrum-8861ad8d23894552b563811f70d54dfe)
+- [Week03 스프린트](https://complete-health-026.notion.site/11-21-Sprint-Scrum-a5956e7afef24140971fc8894c3268bd)
+- [Week04 스프린트](https://complete-health-026.notion.site/11-28-Sprint-Scrum-713a6ab54f1e4ecf8c91fb8a1e32255a)
+- [Week05 스프린트](https://complete-health-026.notion.site/12-05-Sprint-Scrum-58000d29645c451d93b0b2dd7e122bf9)
+- [Week06 스프린트](https://complete-health-026.notion.site/12-12-Sprint-Scrum-6576d64885444a2d9633fcf9a2b49cc7)
 
+<br>
 
-</details>
+## 📝 회고록
 
-<details>
-   <summary>회고록</summary>
-
+- [Week01 회고록](https://complete-health-026.notion.site/11-11-501c9f668cbc4a97a21e9c4779b9204e)
+- [Week02 회고록](https://complete-health-026.notion.site/11-18-a913ca339bcb4a629aecc5b56f56cc74)
+- [Week03 회고록](https://complete-health-026.notion.site/11-25-caf633927dfe47998b3c98f1541cf3a)
+- [Week04 회고록](https://complete-health-026.notion.site/12-02-38011b40bbdc438fbe29a0209a1e678f)
+- [Week05 회고록](https://complete-health-026.notion.site/12-09-120b06cbbb3a417c94e444d8ca42f9c)
+- [Week06 회고록](https://complete-health-026.notion.site/12-16-Last-faa6c9a7f7fc434fb4a6af8e46575e53)
 </details>
 
 <br>
 
-## 💡 그라운드룰
-
-- [우리들이 일하는 방법](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)  
-- [Commit Convention](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%93%95-Commit-Convention)
-
 ## ✍🏻 기획, 기술, 그리고 설계  
-
 - [다이어그램](https://drive.google.com/file/d/10GgDzZtmnbs_KT3bQLODiCxBBxKfl4LH/view?usp=share_link)
+
+<br>
 
 ## 🗣 발표
 
@@ -36,6 +45,8 @@
 - [4주차 데모](https://docs.google.com/presentation/d/1Rnd5yUGbM3twi0fegImawV7SqN78egd211iEun70ctE/edit?usp=sharing)  
 - [5주차 데모](https://docs.google.com/presentation/d/1OHuWm6XRkz0EenOP7r2aEpLGYN_LzW6QHDkoP64Kd6Y/edit?usp=sharing)  
 - [최종](https://docs.google.com/presentation/d/1eF2ENaKEd_8fG7Ab-iyZJcYaO2K9V0mDg-kD1oCHgSw/edit?usp=sharing)
+
+<br>
 
 ## 📝 공부기록
 
