@@ -11,7 +11,7 @@
 
 <br>
 
-## 📚 모각코
+## 📚 팀 소개
 
 - [크루를 소개합니다](https://complete-health-026.notion.site/502f2420e98b4d8499ce60ea6f18772b)👨‍👨‍👧‍👦
 - [우리들이 일하는 방법](https://complete-health-026.notion.site/5b9e4ebb0a754fe3825574ca2ac0f9a5)🤝🏻
