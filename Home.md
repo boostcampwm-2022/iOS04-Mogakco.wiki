@@ -1,5 +1,6 @@
 
 ![image](https://user-images.githubusercontent.com/75964073/207786109-ccdf88bf-2c79-4aff-96e9-964b2632594a.png)
+> _**개발자 스터디 통합 커뮤니티 플랫폼 ‘모각코’입니다.**_
 
 <br>
 
