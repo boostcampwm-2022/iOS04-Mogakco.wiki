@@ -9,23 +9,12 @@
 <details>
    <summary>스프린트 계획 회의록</summary>
 
-- [Week01 스프린트](https://complete-health-026.notion.site/11-07-Sprint-Scrum-4a9480d81c3845e18d6e156279baa9f9)
-- [Week02 스프린트](https://complete-health-026.notion.site/11-14-Sprint-Scrum-8861ad8d23894552b563811f70d54dfe)
-- [Week03 스프린트](https://complete-health-026.notion.site/11-21-Sprint-Scrum-a5956e7afef24140971fc8894c3268bd)
-- [Week04 스프린트](https://complete-health-026.notion.site/11-28-Sprint-Scrum-713a6ab54f1e4ecf8c91fb8a1e32255a)
-- [Week05 스프린트](https://complete-health-026.notion.site/12-05-Sprint-Scrum-58000d29645c451d93b0b2dd7e122bf9)
-- [Week06 스프린트](https://complete-health-026.notion.site/12-12-Sprint-Scrum-6576d64885444a2d9633fcf9a2b49cc7)
+
 </details>
 
 <details>
    <summary>회고록</summary>
 
-- [Week01 회고록](https://complete-health-026.notion.site/11-11-501c9f668cbc4a97a21e9c4779b9204e)
-- [Week02 회고록](https://complete-health-026.notion.site/11-18-a913ca339bcb4a629aecc5b56f56cc74)
-- [Week03 회고록](https://complete-health-026.notion.site/11-25-caf633927dfe47998b3c98f1541cf3a)
-- [Week04 회고록](https://complete-health-026.notion.site/12-02-38011b40bbdc438fbe29a0209a1e678f)
-- [Week05 회고록](https://complete-health-026.notion.site/12-09-120b06cbbb3a417c94e444d8ca42f9c)
-- [Week06 회고록](https://complete-health-026.notion.site/12-16-Last-faa6c9a7f7fc434fb4a6af8e46575e53)
 </details>
 
 <br>
