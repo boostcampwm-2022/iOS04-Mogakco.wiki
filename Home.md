@@ -5,6 +5,8 @@
 |**S005_김범수**|**S026_신소민**|**S030_오국원**|**S043_이주훈**|
 |[@beomsoo0](https://github.com/beomsoo0)|[@sominn9](https://github.com/sominn9)|[@oguuk](https://github.com/oguuk)|[@juhoon-lee](https://github.com/juhoon-lee)|
 
+<br>
+
 ## 👉🏻 [모각코 다운받기](https://apps.apple.com/kr/app/%EB%AA%A8%EA%B0%81%EC%BD%94/id6444737400) 👈🏻
 
 <br>
