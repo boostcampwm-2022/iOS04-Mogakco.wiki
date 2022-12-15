@@ -49,7 +49,7 @@
 
 <br>
 
-## 📝 공부기록
+## 📝 학습
 
 - [RxSwift vs Combine](https://complete-health-026.notion.site/RxSwift-vs-Combine-d9276175144d46cab5c5af33ec8d7c43)
 - [애자일의 이해](https://complete-health-026.notion.site/243b207c0e1d4d6b922f33491f7faa8f)
