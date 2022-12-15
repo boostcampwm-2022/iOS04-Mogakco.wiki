@@ -19,16 +19,9 @@
 - [Commit 컨벤션](https://complete-health-026.notion.site/Commit-Convention-39edbb65c8084706bea16ffac002108e) ⛓
 - [Branch, Merge 전략](https://complete-health-026.notion.site/branch-merge-c26f05d084534a8eb38c7f88e08e88b0) 🪵
 - [백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)🤖
-
-## 🌟 기획 및 디자인
-
-- [제품 백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)
 - [디자인](https://www.figma.com/file/lCKJTU7CJyAtbnLg9OQz1w/%EB%AA%A8%EA%B0%81%EC%BD%94-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)🧑🏻‍🎨
 
-## 📑 자료
-- [Issue Template](https://complete-health-026.notion.site/37da46f0a4ea4c3f828528b920b4c8ea)
-- [PR Template](https://complete-health-026.notion.site/PR-Templates-285ec0a598c14176bfca22a6b2254b07)
-- [Scrum Template](https://complete-health-026.notion.site/ffbefe3a416d43029f906e7ebd33d355)
+<br>
 
 ## 👩‍👩‍👧‍👦 미팅 기록
 | | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 |
@@ -41,6 +34,9 @@
 | 6주차 |[🗒️](https://complete-health-026.notion.site/12-12-Sprint-Scrum-6576d64885444a2d9633fcf9a2b49cc7)| | | | |
 
 ## 🗣 발표
+|Week1|Week2|Week3|Week4|Week5|Week6|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|[기획 발표](https://docs.google.com/presentation/d/1LrH7-uDPvk7mrnqP2KfXXwr5yw4cxkZt6HaNpLbsSL8/edit?usp=sharing)|[2주차 데모](https://docs.google.com/presentation/d/11vrCtEAmVE5KvalWWaEnx8s6xG30QReDmYDTwYW-bFY/edit?usp=sharing)|[3주차 데모](https://docs.google.com/presentation/d/1texJW-04Jr-KTFAqzkOs1MjAlacri3BuVQWX6kvgpB8/edit?usp=sharing)|[4주차 데모](https://docs.google.com/presentation/d/1Rnd5yUGbM3twi0fegImawV7SqN78egd211iEun70ctE/edit?usp=sharing)|[5주차 데모](https://docs.google.com/presentation/d/1OHuWm6XRkz0EenOP7r2aEpLGYN_LzW6QHDkoP64Kd6Y/edit?usp=sharing)|[최종](https://docs.google.com/presentation/d/1eF2ENaKEd_8fG7Ab-iyZJcYaO2K9V0mDg-kD1oCHgSw/edit?usp=sharing)|
 
 ## 📝 공부기록
 
