@@ -5,17 +5,23 @@
 |**S005_김범수**|**S026_신소민**|**S030_오국원**|**S043_이주훈**|
 |[@beomsoo0](https://github.com/beomsoo0)|[@sominn9](https://github.com/sominn9)|[@oguuk](https://github.com/oguuk)|[@juhoon-lee](https://github.com/juhoon-lee)|
 
-## 📚 그라운드 룰 
+## 👉🏻 [모각코 다운받기](https://apps.apple.com/kr/app/%EB%AA%A8%EA%B0%81%EC%BD%94/id6444737400) 👈🏻
 
-- [우리들이 일하는 방법](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%91%8A%F0%9F%8F%BB-%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
-- [Commit Convention](https://github.com/boostcampwm-2022/iOS04-Mogakco/wiki/%F0%9F%93%95-Commit-Convention)
-- [브랜치 전략](https://complete-health-026.notion.site/branch-merge-f0ed07652fc048658e68f17b4b1e3a26)
-- [Coding Convention](https://complete-health-026.notion.site/39313dc903374f699a5827c8f51238b1)
+<br>
+
+## 📚 모각코
+
+- [크루를 소개합니다](https://complete-health-026.notion.site/502f2420e98b4d8499ce60ea6f18772b)👨‍👨‍👧‍👦
+- [우리들이 일하는 방법](https://complete-health-026.notion.site/5b9e4ebb0a754fe3825574ca2ac0f9a5)🤝🏻
+- [Code 스타일 & 컨벤션](https://complete-health-026.notion.site/1c3e42e1191b46b395dfc852a6efaf83) ⌨️
+- [Commit 컨벤션](https://complete-health-026.notion.site/Commit-Convention-39edbb65c8084706bea16ffac002108e) ⛓
+- [Branch, Merge 전략](https://complete-health-026.notion.site/branch-merge-c26f05d084534a8eb38c7f88e08e88b0) 🪵
+- [백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)🤖
 
 ## 🌟 기획 및 디자인
 
 - [제품 백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)
-- [디자인](https://www.figma.com/file/lCKJTU7CJyAtbnLg9OQz1w/%EB%AA%A8%EA%B0%81%EC%BD%94-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)
+- [디자인](https://www.figma.com/file/lCKJTU7CJyAtbnLg9OQz1w/%EB%AA%A8%EA%B0%81%EC%BD%94-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)🧑🏻‍🎨
 
 ## 📑 자료
 - [Issue Template](https://complete-health-026.notion.site/37da46f0a4ea4c3f828528b920b4c8ea)
@@ -31,3 +37,14 @@
 | 4주차 |[🗒️](https://complete-health-026.notion.site/11-28-Sprint-Scrum-713a6ab54f1e4ecf8c91fb8a1e32255a) | [🗒️](https://complete-health-026.notion.site/11-29-Daily-Scrum-eeed832a0b9b4a0486427b555ed7e0ce) |[🗒️](https://complete-health-026.notion.site/11-30-Daily-Scrum-68eff6d215c843d59958f9b0d1237884) | [🗒️](https://complete-health-026.notion.site/12-01-Daily-Scrum-eff49698944d4243841d73251015fe3d) | [🗒️](https://complete-health-026.notion.site/12-02-38011b40bbdc438fbe29a0209a1e678f) |
 | 5주차 |[🗒️](https://complete-health-026.notion.site/12-05-Sprint-Scrum-58000d29645c451d93b0b2dd7e122bf9) | [🗒️](https://complete-health-026.notion.site/12-06-Daily-Scrum-fc055717e65e4edb87ec0fe581d71b4b) | [🗒️](https://complete-health-026.notion.site/12-07-Daily-Scrum-1f2eb977deb143b7a4e8217ba859a1f7) | [🗒️](https://complete-health-026.notion.site/12-08-Daily-Scrum-089b5d6821b04ad3a03ec8a5eb7404ba) | [🗒️](https://complete-health-026.notion.site/12-09-120b06cbbb3a417c94e444d8ca42f9ca) |
 | 6주차 |[🗒️](https://complete-health-026.notion.site/12-12-Sprint-Scrum-6576d64885444a2d9633fcf9a2b49cc7)| | | | |
+
+## 🗣 발표
+
+## 📝 공부기록
+
+- [RxSwift vs Combine](https://complete-health-026.notion.site/RxSwift-vs-Combine-d9276175144d46cab5c5af33ec8d7c43)
+- [애자일의 이해](https://complete-health-026.notion.site/243b207c0e1d4d6b922f33491f7faa8f)
+- [Git-Hook with SwiftLint](https://complete-health-026.notion.site/Git-Hook-with-SwiftLint-b6ab342cb278491094871854154f2414)
+- [채팅 기능 구현](https://complete-health-026.notion.site/38c96fa2c6464f94b6bdddd60b3877cc)
+- [애니메이션을 넣어보고 싶다!(CGAffineTransform)](https://complete-health-026.notion.site/CGAffineTransform-4301db2f5205424ca740b9af2d56de75)
+- [Keychain](https://complete-health-026.notion.site/Keychain-95f8add095d64353a6ab546590b01c69)
