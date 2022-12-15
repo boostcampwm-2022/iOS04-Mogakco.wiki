@@ -1,11 +1,11 @@
 
 ![image](https://user-images.githubusercontent.com/75964073/207786109-ccdf88bf-2c79-4aff-96e9-964b2632594a.png)
-> _**개발자 스터디 통합 커뮤니티 플랫폼 모각코**_ 
+<br>
+
+👨🏻‍💻 개발자 스터디 통합 커뮤니티 플랫폼 모각코 👨🏻‍💻
 
 <p align="left"><a href="https://apps.apple.com/kr/app/%EB%AA%A8%EA%B0%81%EC%BD%94/id6444737400"> <img src="https://user-images.githubusercontent.com/75964073/207787406-cfe907c4-8ea3-4fb3-bb56-e1faabb02e0d.png" width=20%></p>
 
-
-<br>
 <br>
 
 ## 김신오이 팀👨‍👨‍👧‍👦
