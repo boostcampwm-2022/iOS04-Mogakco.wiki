@@ -1,5 +1,4 @@
 
-# Mogakco
 ![image](https://user-images.githubusercontent.com/75964073/207786109-ccdf88bf-2c79-4aff-96e9-964b2632594a.png)
 
 <br>
