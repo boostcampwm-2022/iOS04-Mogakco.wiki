@@ -39,6 +39,8 @@
 | 5주차 |[🗒️](https://complete-health-026.notion.site/12-05-Sprint-Scrum-58000d29645c451d93b0b2dd7e122bf9) | [🗒️](https://complete-health-026.notion.site/12-06-Daily-Scrum-fc055717e65e4edb87ec0fe581d71b4b) | [🗒️](https://complete-health-026.notion.site/12-07-Daily-Scrum-1f2eb977deb143b7a4e8217ba859a1f7) | [🗒️](https://complete-health-026.notion.site/12-08-Daily-Scrum-089b5d6821b04ad3a03ec8a5eb7404ba) | [🗒️](https://complete-health-026.notion.site/12-09-120b06cbbb3a417c94e444d8ca42f9ca) |
 | 6주차 |[🗒️](https://complete-health-026.notion.site/12-12-Sprint-Scrum-6576d64885444a2d9633fcf9a2b49cc7)| | | | |
 
+<br>
+
 ## 🗣 발표
 |Week1|Week2|Week3|Week4|Week5|Week6|
 |:-:|:-:|:-:|:-:|:-:|:-:|
