@@ -6,6 +6,7 @@
 - [Commit 컨벤션](https://complete-health-026.notion.site/Commit-Convention-39edbb65c8084706bea16ffac002108e) ⛓
 - [Branch, Merge 전략](https://complete-health-026.notion.site/branch-merge-c26f05d084534a8eb38c7f88e08e88b0) 🪵
 - [백로그](https://complete-health-026.notion.site/1908e0915cb741e18d2a5310c0e85015)🤖
+- [디자인](https://www.figma.com/file/lCKJTU7CJyAtbnLg9OQz1w/%EB%AA%A8%EA%B0%81%EC%BD%94-%EC%95%B1-%EB%94%94%EC%9E%90%EC%9D%B8)🧑🏻‍🎨
 
 <br>
 
