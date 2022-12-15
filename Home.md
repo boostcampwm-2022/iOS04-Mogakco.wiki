@@ -44,7 +44,9 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |[📺](https://docs.google.com/presentation/d/1LrH7-uDPvk7mrnqP2KfXXwr5yw4cxkZt6HaNpLbsSL8/edit?usp=sharing)|[📺](https://docs.google.com/presentation/d/11vrCtEAmVE5KvalWWaEnx8s6xG30QReDmYDTwYW-bFY/edit?usp=sharing)|[📺](https://docs.google.com/presentation/d/1texJW-04Jr-KTFAqzkOs1MjAlacri3BuVQWX6kvgpB8/edit?usp=sharing)|[📺](https://docs.google.com/presentation/d/1Rnd5yUGbM3twi0fegImawV7SqN78egd211iEun70ctE/edit?usp=sharing)|[📺](https://docs.google.com/presentation/d/1OHuWm6XRkz0EenOP7r2aEpLGYN_LzW6QHDkoP64Kd6Y/edit?usp=sharing)|[📺](https://docs.google.com/presentation/d/1eF2ENaKEd_8fG7Ab-iyZJcYaO2K9V0mDg-kD1oCHgSw/edit?usp=sharing)|
 
-## 📝 공부기록
+<br>
+
+## 📝 학습
 
 - [RxSwift vs Combine](https://complete-health-026.notion.site/RxSwift-vs-Combine-d9276175144d46cab5c5af33ec8d7c43)
 - [애자일의 이해](https://complete-health-026.notion.site/243b207c0e1d4d6b922f33491f7faa8f)
