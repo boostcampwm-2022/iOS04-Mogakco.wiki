@@ -1,4 +1,10 @@
-# 🥒김신오이 팀 소개🥒
+
+# Mogakco
+![image](https://user-images.githubusercontent.com/75964073/207786109-ccdf88bf-2c79-4aff-96e9-964b2632594a.png)
+
+<br>
+
+# 김신오이 팀👨‍👨‍👧‍👦
 
 |<img src="https://avatars.githubusercontent.com/u/73675540?v=4" width="150">|<img src="https://avatars.githubusercontent.com/u/109145755?v=4" width="150">|<img src="https://avatars.githubusercontent.com/u/75964073?v=4" width="150">|<img src="https://avatars.githubusercontent.com/u/86254784?v=4" width="150">|
 |:--:|:--:|:--:|:--:|
